@@ -1,6 +1,6 @@
 {
-  "name": "App Saudação",
-  "short_name": "Saudação",
+  "name": "WF-Report",
+  "short_name": "WF-Report",
   "start_url": "index.html",
   "display": "standalone",
   "background_color": "#ffffff",
@@ -8,7 +8,7 @@
   "orientation": "portrait",
   "icons": [
     {
-      "src": "icone-192.png",
+      "src": "icon-192.png",
       "sizes": "192x192",
       "type": "image/png"
     },
