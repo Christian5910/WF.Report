@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>:3</title>
+    <link rel="stylesheet" href="Colorido.css">
+    <script src="Javinhas.js" defer></script>
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#000000">
+</head>
+
+<body>
+    <div class="container">
+        <h2 id="titulo">Bem-vindo!</h2>
+    </div>
+ 
+    <p id="princ">Quer saber um pouco mais?</p>
+    <p id = "mensagemDia"></p>
+
+    <div class="informacoes">
+        <p id="hora"></p>
+        <p id = "clima"></p>
+        <p id="data"></p>
+    </div>
+
+    <div id="temp"></div>
+</body>
+<script>
+    if ("serviceWorker" in navigator) {
+        navigator.serviceWorker.register("service-worker.js")
+        .then(() => console.log("Service Worker registrado"))
+        .catch(err => console.log(" Erro no SW:", err));
+    }
+</script>
+</html>

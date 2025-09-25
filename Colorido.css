@@ -1,0 +1,88 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    margin: 0;
+    padding: 20px; /* padding lateral para evitar borda colada */
+    background-color: #9c9c9c;
+    color: rgb(0, 0, 0);
+    transition: background-color 3s ease, color 3s ease;
+    text-align: center;
+}
+
+.container {
+    background-color: #ffffff98; /* mesma cor que antes */
+    padding: 5%;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    margin: 40px auto;
+    width: 100%;
+    max-width: 700px;
+}
+
+h1#titulo {
+    margin-top: 30px;
+    color: inherit;
+    transition: color 3s ease;
+    font-size: 2rem;
+}
+
+p#princ {
+    font-size: 1.5rem;
+    padding: 1%;
+    color: inherit;
+    margin: 20px 0;
+}
+
+p#mensagemDia {
+    font-size: 1rem;
+    padding: 1%;
+    color: inherit;  
+    margin: 15px 0;
+}
+
+.informacoes {
+    background-color: #ffffff98;
+    padding: 5%;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    margin: 30px auto;
+    width: 100%;
+    max-width: 700px;
+}
+
+#hora, #data {
+    font-size: 1.2rem;
+    margin: 10px 0;
+}
+
+/* -------- Responsividade para Mobile -------- */
+@media (max-width: 600px) {
+    body {
+        padding: 15px; /* mantém espaçamento mesmo em telas pequenas */
+    }
+
+    h1#titulo {
+        font-size: 1.6rem;
+    }
+
+    p#princ {
+        font-size: 1.2rem;
+    }
+
+    p#mensagemDia {
+        font-size: 1rem;
+    }
+
+    #hora, #data {
+        font-size: 1rem;
+    }
+
+    .container, .informacoes {
+        padding: 6%;
+        border-radius: 10px;
+        margin: 20px auto;
+    }
+}
